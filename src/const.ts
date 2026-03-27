@@ -31,6 +31,7 @@ import imageRed from './img/charger_red_223x302.png';
 import imageBlack from './img/charger_black_223x302.png';
 import imageWhite from './img/charger_white_223x302.png';
 import imageDarkblue from './img/charger_darkblue_223x302.png';
+import imageChargePoint from './img/charger_chargepoint.png';
 export const DEFAULT_IMAGE = 'Generic';
 export const CHARGER_IMAGES = {
   'Generic': imageGeneric,
@@ -39,6 +40,7 @@ export const CHARGER_IMAGES = {
   'Black': imageBlack,
   'White': imageWhite,
   'Darkblue': imageDarkblue,
+  'ChargePoint': imageChargePoint,
 };
 
 export const DEFAULT_CURRENTLIMITS = [8.0, 10.0, 16.0, 20.0, 25.0, 32.0];
@@ -50,6 +52,7 @@ export const CARD_THEMES = [
   { name: 'theme_transp_black', desc: 'Transparent Black' },
   { name: 'theme_transp_white', desc: 'Transparent White' },
   { name: 'theme_lightgrey_blue', desc: 'LightGrey Blue' },
+  { name: 'theme_chargepoint', desc: 'ChargePoint Orange' },
 ];
 
 

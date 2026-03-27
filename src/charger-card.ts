@@ -932,6 +932,13 @@ export class ChargerCard extends LitElement {
         this.style.setProperty('--custom-icon-color', '#03A9F4');
         break;
       }
+      case 'theme_chargepoint': {
+        this.style.setProperty('--custom-card-background-color', '#ff7a14');
+        this.style.setProperty('--custom-text-color', '#FFFFFF');
+        this.style.setProperty('--custom-primary-color', '#ff7a14');
+        this.style.setProperty('--custom-icon-color', '#FFFFFF');
+        break;
+      }
       default: {
         this.style.setProperty('--custom-card-background-color', '#03A9F4');
         this.style.setProperty('--custom-text-color', '#FFFFFF');

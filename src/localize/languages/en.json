@@ -136,6 +136,33 @@
   },
 
 
+  "chargepoint": {
+    "common": {
+      "network": "Network",
+      "power_output": "Power Output",
+      "energy_output": "Energy Output",
+      "charging_time": "Charging Time",
+      "miles_added": "Miles Added",
+      "miles_hour_added": "Miles per Hour",
+      "charge_cost": "Charge Cost",
+      "charging_cable": "Charging Cable",
+      "charging_amperage_limit": "Amperage Limit",
+      "led_brightness": "LED Brightness",
+      "charging_status": "Charging Status",
+      "start": "Start",
+      "stop": "Stop",
+      "restart": "Restart",
+      "click_for_group1": "Live Data",
+      "click_for_group2": "Settings",
+      "click_for_group3": "Schedule",
+      "charging_schedule": "Charging Schedule",
+      "weekday_schedule_start": "Weekday Start",
+      "weekday_schedule_end": "Weekday End",
+      "weekend_schedule_start": "Weekend Start",
+      "weekend_schedule_end": "Weekend End"
+    }
+  },
+
   "test": {
     "status" : {
       "disconnected": "Disconnected",

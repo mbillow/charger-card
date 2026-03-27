@@ -8,6 +8,7 @@ import * as ocpp from './templates/const_ocpp';
 import * as wallbox from './templates/const_wallbox';
 import * as tesla_custom from './templates/const_tesla_custom';
 import * as zaptec_custom from './templates/const_zaptec';
+import * as chargepoint from './templates/const_chargepoint';
 
 export const CARDTEMPLATES:template[] = [
   easee.data,
@@ -18,6 +19,7 @@ export const CARDTEMPLATES:template[] = [
   wallbox.data,
   tesla_custom.data,
   zaptec_custom.data,
+  chargepoint.data,
 ];
 
 
